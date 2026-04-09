@@ -39,6 +39,4 @@ src/
 1. Make changes locally or pull from GitHub
 2. In Roblox Studio, use the Rojo plugin to sync the local files back into the game
 
-## License
-
-[Add your license here]
+#
