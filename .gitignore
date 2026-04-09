@@ -1,0 +1,24 @@
+# Ignore Rojo build output
+build/
+
+# Ignore temporary/local files
+.DS_Store
+*.swp
+*.swo
+*~
+.idea/
+.vscode/
+
+# Ignore Roblox Studio files
+*.rbxl
+*.rbxlx
+*.rbxm
+*.rbxmx
+
+# Ignore Rojo cache and temp files
+.rojo/
+rojo.lock
+
+# Ignore node_modules if using Wally/npm
+node_modules/
+Packages/
